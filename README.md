@@ -21,3 +21,9 @@ Domowy serwer, na którym uczę się administracji Linuksem, sieci i Dockera.
 ## Struktura repozytorium
 - `immich/`: konfiguracja Immicha
 - `adguard/`: konfiguracja AdGuard Home
+
+## Decyzje i ograniczenia
+- Router (LTE) nie pozwala zmienić DNS w DHCP, a DHCP z AdGuarda
+  powodowało zawieszanie routera, więc DNS ustawiam ręcznie na urządzeniach.
+- Poza domem blokowanie reklam działa przez Tailscale (global nameserver).
+- Nowe urządzenia wymagają ręcznego wpisania DNS.
