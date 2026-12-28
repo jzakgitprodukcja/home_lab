@@ -1,0 +1,10 @@
+.env
+*.key
+*.pem
+*.crt
+secrets/
+data/
+volumes/
+*.log
+*.sql
+*.bak
